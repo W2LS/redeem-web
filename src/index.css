@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+:root {
+  --maszdq-black: #000000;
+  --maszdq-teal: #2ED1A2;
+  --maszdq-navy: #0F1E2E;
+  --maszdq-white: #FFFFFF;
+  --maszdq-gray: #6B7280;
+  --maszdq-red: #EF4444;
+}
+
+body {
+  background: var(--maszdq-black);
+  color: var(--maszdq-white);
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.maszdq-gradient {
+  background: linear-gradient(135deg, var(--maszdq-black) 0%, var(--maszdq-navy) 50%, var(--maszdq-black) 100%);
+}
+
+.maszdq-card {
+  background: rgba(15, 30, 46, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(46, 209, 162, 0.2);
+  border-radius: 16px;
+}
+
+.maszdq-button {
+  background: linear-gradient(135deg, var(--maszdq-teal) 0%, #26B89A 100%);
+  color: var(--maszdq-black);
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.maszdq-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(46, 209, 162, 0.3);
+}
+
+.maszdq-input {
+  background: rgba(15, 30, 46, 0.6);
+  border: 2px solid rgba(46, 209, 162, 0.3);
+  color: var(--maszdq-white);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.maszdq-input:focus {
+  border-color: var(--maszdq-teal);
+  box-shadow: 0 0 0 3px rgba(46, 209, 162, 0.1);
+  outline: none;
+}
+
+.maszdq-logo {
+  background: linear-gradient(135deg, var(--maszdq-teal) 0%, #26B89A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.reward-card {
+  background: linear-gradient(135deg, rgba(46, 209, 162, 0.1) 0%, rgba(15, 30, 46, 0.8) 100%);
+  border: 2px solid var(--maszdq-teal);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 20px rgba(46, 209, 162, 0.3);
+  }
+  to {
+    box-shadow: 0 0 30px rgba(46, 209, 162, 0.6);
+  }
+}
+
+.admin-panel {
+  background: rgba(15, 30, 46, 0.95);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(46, 209, 162, 0.3);
+}
+
+.status-active {
+  color: var(--maszdq-teal);
+  background: rgba(46, 209, 162, 0.1);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.status-used {
+  color: var(--maszdq-red);
+  background: rgba(239, 68, 68, 0.1);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
