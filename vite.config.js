@@ -9,12 +9,13 @@ const __dirname = path.dirname(__filename);
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  base: '/redeem-web/',
   plugins: [react()],
   resolve: {
     alias: {
       // Baris ini adalah kuncinya:
       // Ini memberitahu Vite bahwa "@" sama dengan "folder-proyek/src"
-      '@': path.resolve(__dirname, 'src'), 
+      '@': path.resolve(__dirname, 'src'),
     },
   },
 });
